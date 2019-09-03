@@ -1,4 +1,4 @@
-Welcome to the test1 wiki!
+# It's not hard to have nice and pleasing documentation
 
 it would be nice to have the preview side by side.
 
